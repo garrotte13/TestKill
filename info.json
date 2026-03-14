@@ -1,0 +1,9 @@
+{
+    "name": "TestKill",
+    "version": "1.0.0",
+    "title": "TestKill",
+    "author": "garrotte",
+    "description": "TestKill mod",
+    "factorio_version": "2.0",
+    "dependencies": ["base >= 2.0.68"]
+  }
